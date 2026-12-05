@@ -1,3 +1,5 @@
+> 镜像自 [putyy/res-downloader](https://github.com/putyy/res-downloader)，原仓库更新由 GitHub Actions 自动同步。
+
 <div align="center">
 
 <a href="https://github.com/putyy/res-downloader"><img src="build/appicon.png" width="120"/></a>
